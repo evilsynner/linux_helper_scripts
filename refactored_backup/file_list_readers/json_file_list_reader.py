@@ -10,4 +10,4 @@ class JSONFileListReader(FileListReader):
     def get_file_list(self) -> list[str]:
         with self._file.open("r", encoding="utf-8") as file:
             data = json_load(file)
-            breakpoint()
+            return data
