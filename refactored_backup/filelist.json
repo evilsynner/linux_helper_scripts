@@ -1,3 +1,28 @@
 {
-  "Name": "Aurelius"
+  "destination": "FOO",
+  "file": [
+		"file1.txt",
+		"file10.txt",
+		"file2.txt",
+		"file3.txt",
+		"file4.txt",
+		"file5.txt",
+		"file6.txt",
+		"file7.txt",
+		"file8.txt",
+		"file9.txt"
+
+  ],
+  "directory": [
+		"directory11",
+		"directory12",
+		"directory13",
+		"directory14",
+		"directory15",
+		"directory16",
+		"directory17",
+		"directory18",
+		"directory19",
+		"directory20"
+  ]
 }

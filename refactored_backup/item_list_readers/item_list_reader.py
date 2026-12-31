@@ -1,6 +1,6 @@
 from abc import ABC, abstractmethod
 
-class FileListReader(ABC):
+class ItemListReader(ABC):
     @abstractmethod
-    def get_file_list(self) -> list[str]:
+    def get_item_list(self) -> list[str]:
         pass

@@ -1,11 +1,11 @@
 from pathlib import Path
-from file_list_readers.json_file_list_reader import JSONFileListReader
+from item_list_readers.json_item_list_reader import JSONItemListReader
 
 class App:
     def start(self):
-        file_list_path = Path(__file__).parent / "filelist.json"
-        file_reader = JSONFileListReader(file=file_list_path)
-        files_list = file_reader.get_file_list()
+        item_list_path = Path(__file__).parent / "filelist.json"
+        file_reader = JSONItemListReader(file=item_list_path)
+        item_list = file_reader.get_item_list()
         breakpoint()
 
 
